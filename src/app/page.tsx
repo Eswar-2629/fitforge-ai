@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";import Nav from "@/components/Nav";import {BrainCircuit,Activity,ChartNoAxesCombined,ArrowUpRight,ShieldCheck} from "lucide-react";import dynamic from "next/dynamic";
 const TrainerScene=dynamic(()=>import("@/components/TrainerScene"),{ssr:false,loading:()=> <div className="h-[360px] animate-pulse rounded-2xl bg-zinc-900"/>});
 const features=[["AI workout plans","Plans adapt to your schedule, experience and available equipment.",BrainCircuit],["Interactive 3D trainer","Explore exercise demonstrations with a rotatable 3D model.",Activity],["Progress insights","Track completed sessions and build consistent habits.",ChartNoAxesCombined],["Private by design","Password hashing, protected APIs and secure sessions.",ShieldCheck]] as const;
