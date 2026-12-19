@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {currentUser} from "@/lib/auth";import {db} from "@/lib/db";
+export async function POST(_:Request,{params}:{params:Promise<{id:string}>}){const u=await currentUser();if(!u)return NextResponse.json({error:"Unauthorized"},{status:401});const {id}=await params;const result=await db.workout.updateMany({where:{id,userId:u.id},data:{completedAt:new Date()}});if(!result.count)return NextResponse.json({error:"Workout not found."},{status:404});return NextResponse.json({ok:true});}

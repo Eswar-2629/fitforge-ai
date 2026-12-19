@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:dark}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#09090b;color:#fafafa;font-family:Arial,Helvetica,sans-serif}
+.grid-bg{background-image:linear-gradient(rgba(163,230,53,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(163,230,53,.035) 1px,transparent 1px);background-size:42px 42px}
+.glass{background:rgba(24,24,27,.78);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(16px)}
+.lime-glow{box-shadow:0 0 45px rgba(163,230,53,.12)}.muted{color:#a1a1aa}
+input,select,textarea{background:#09090b;border:1px solid #3f3f46;border-radius:10px;padding:11px;color:white;width:100%;outline:none}input:focus,select:focus,textarea:focus{border-color:#a3e635}
+button{transition:transform .2s,opacity .2s}button:hover{transform:translateY(-1px)}button:disabled{opacity:.5;cursor:not-allowed}
